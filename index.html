@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PMConnect — Where Product Managers Build Africa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">PMConnect</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#what-we-do">What We Do</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#proof">Community</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="#events" class="btn btn-ghost">View Events</a>
+    <a href="#pricing" class="btn btn-primary">Join Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="hero-orb orb-3"></div>
+  </div>
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Now accepting new members · Lagos & Online
+        </div>
+        <h1 class="hero-title">
+          Where Product<br>
+          Managers<br>
+          <span class="gradient-text">Connect & Build</span>
+        </h1>
+        <p class="hero-sub">Nigeria's most ambitious PM community. Monthly meetups, hands-on workshops, mentorship and a network that actually moves your career forward.</p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary btn-lg">
+            <span>Join the Community</span>
+            <span>→</span>
+          </a>
+          <a href="#events" class="btn btn-outline btn-lg">View Events</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num gradient-text">1,200+</div>
+            <div class="hero-stat-label">Members</div>
+          </div>
+          <div>
+            <div class="hero-stat-num gradient-text">48</div>
+            <div class="hero-stat-label">Events Hosted</div>
+          </div>
+          <div>
+            <div class="hero-stat-num gradient-text">6</div>
+            <div class="hero-stat-label">Cities</div>
+          </div>
+          <div>
+            <div class="hero-stat-num gradient-text">94%</div>
+            <div class="hero-stat-label">Would Recommend</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <!-- Behind card 1 -->
+          <div class="hcard hcard-behind1">
+            <div class="hcard-chip chip-free">● Free Event</div>
+            <div class="hcard-title">PM Breakfast Session</div>
+            <div class="hcard-meta">Sat, 17 May · Lagos Island</div>
+            <div class="hcard-divider"></div>
+            <div class="avatar-row">
+              <div class="mini-avatar" style="background:#7c5cfc;color:#fff">TU</div>
+              <div class="mini-avatar" style="background:#2de2b8;color:#031a14">AA</div>
+              <div class="mini-avatar" style="background:#ff6b9d;color:#fff">ZO</div>
+              <div class="mini-avatar" style="background:var(--surface2);color:var(--text2);font-size:9px">+14</div>
+            </div>
+          </div>
+          <!-- Main card -->
+          <div class="hcard hcard-main">
+            <div class="hcard-header">
+              <div class="hcard-avatar" style="background:var(--grad1);color:#fff">PM</div>
+              <div>
+                <div class="hcard-title" style="margin:0 0 2px">Product Strategy Deep Dive</div>
+                <div class="hcard-meta">Workshop · 3 hrs</div>
+              </div>
+            </div>
+            <div class="hcard-chip chip-live">🔴 Live Registration Open</div>
+            <div style="font-size:13px;color:var(--text3);margin-bottom:14px">Join 80 PMs for a hands-on session on roadmapping, stakeholder alignment, and OKR frameworks.</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--border)">
+              <div>
+                <div style="font-family:var(--font-display);font-size:20px;font-weight:700;color:var(--teal)">₦5,000</div>
+                <div style="font-size:11px;color:var(--text3)">Fri 23 May · Lekki Phase 1</div>
+              </div>
+              <button class="event-reg-btn" onclick="openModal('Product Strategy Deep Dive', '₦5,000', 'Fri 23 May · Lekki')">Register →</button>
+            </div>
+            <div class="avatar-row" style="margin-top:16px">
+              <div class="mini-avatar" style="background:#7c5cfc;color:#fff">BO</div>
+              <div class="mini-avatar" style="background:#ff6b9d;color:#fff">FA</div>
+              <div class="mini-avatar" style="background:#2de2b8;color:#031a14">KS</div>
+              <div class="mini-avatar" style="background:#ffb547;color:#1a0f00">NI</div>
+              <div class="mini-avatar" style="background:var(--surface2);color:var(--text2);font-size:9px">+62</div>
+            </div>
+          </div>
+          <!-- Behind card 2 -->
+          <div class="hcard hcard-behind2">
+            <div class="hcard-chip chip-paid">★ Pro Members</div>
+            <div class="hcard-title">1-on-1 Mentorship Match</div>
+            <div class="hcard-meta">Ongoing · Remote</div>
+            <div style="margin-top:12px;font-size:13px;color:var(--text3)">Get matched with a senior PM at a top tech company.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="section-tag">Who We Are</div>
+        <h2 class="heading-lg" style="margin-bottom:20px">Built by PMs,<br>for <span class="gradient-text">ambitious PMs</span></h2>
+        <p style="color:var(--text2);font-size:16px;line-height:1.8;margin-bottom:20px;font-weight:300">PMConnect started in Lagos as a small breakfast meetup. Today, we're the fastest-growing product management community in West Africa — uniting builders, leaders, and aspiring PMs under one roof.</p>
+        <p style="color:var(--text2);font-size:16px;line-height:1.8;font-weight:300">Whether you're breaking into product, scaling your first team, or leading at a Series B startup — there's a seat at this table for you.</p>
+        <div class="audience-pills" style="margin-top:32px">
+          <span class="pill pill-purple">Aspiring PMs</span>
+          <span class="pill pill-teal">Experienced PMs</span>
+          <span class="pill pill-rose">Startup Founders</span>
+          <span class="pill pill-amber">Tech Enthusiasts</span>
+          <span class="pill pill-purple">Engineering Leaders</span>
+          <span class="pill pill-teal">Design Thinkers</span>
+        </div>
+      </div>
+      <div class="reveal" style="transition-delay:0.15s">
+        <div class="about-quote-card">
+          <div class="quote-mark">"</div>
+          <p class="quote-text">PMConnect didn't just give me a network — it gave me the frameworks, mentors, and confidence to land my first Head of Product role within 8 months of joining.</p>
+          <div class="quote-author">
+            <div class="quote-avatar">FA</div>
+            <div>
+              <div style="font-weight:500;font-size:14px">Fatimah Adesanya</div>
+              <div style="font-size:12px;color:var(--text3)">Head of Product · Fintrek Africa</div>
+            </div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px">
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px">
+            <div style="font-family:var(--font-display);font-size:24px;font-weight:700;color:var(--teal);margin-bottom:4px">3+ yrs</div>
+            <div style="font-size:13px;color:var(--text3)">Community running</div>
+          </div>
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px">
+            <div style="font-family:var(--font-display);font-size:24px;font-weight:700;color:var(--accent3);margin-bottom:4px">6 cities</div>
+            <div style="font-size:13px;color:var(--text3)">Across West Africa</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISION & MISSION -->
+<section id="vision">
+  <div class="container">
+    <div style="text-align:center;max-width:560px;margin:0 auto 16px" class="reveal">
+      <div class="section-tag" style="margin:0 auto 24px;display:inline-flex">Our North Star</div>
+      <h2 class="heading-lg">Vision &amp; <span class="gradient-text">Mission</span></h2>
+    </div>
+    <div class="vm-grid reveal" style="transition-delay:0.1s">
+      <div class="vm-card vision">
+        <div class="vm-icon icon-purple">🔭</div>
+        <div class="vm-label">Vision</div>
+        <h3 class="vm-heading">Building Africa's Strongest PM Ecosystem</h3>
+        <p class="vm-text">We envision a future where every talented product mind in Africa has access to world-class knowledge, networks, and opportunities — regardless of where they are on their journey. A continent where African-built products set the global standard.</p>
+      </div>
+      <div class="vm-card mission">
+        <div class="vm-icon icon-teal">🚀</div>
+        <div class="vm-label">Mission</div>
+        <h3 class="vm-heading">Accelerating Growth Through Community</h3>
+        <p class="vm-text">We deliver this through intentional events, structured mentorship, peer learning circles, and honest conversations about what it actually takes to build great products. We don't do fluff — we do frameworks, feedback, and field-tested experience.</p>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:24px" class="reveal" style="transition-delay:0.2s">
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;gap:14px">
+        <span style="font-size:22px">🤝</span>
+        <div>
+          <div style="font-weight:500;font-size:14px">Mentorship</div>
+          <div style="font-size:12px;color:var(--text3)">Senior PM pairing</div>
+        </div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;gap:14px">
+        <span style="font-size:22px">📚</span>
+        <div>
+          <div style="font-weight:500;font-size:14px">Knowledge</div>
+          <div style="font-size:12px;color:var(--text3)">Workshops & resources</div>
+        </div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;gap:14px">
+        <span style="font-size:22px">🌍</span>
+        <div>
+          <div style="font-weight:500;font-size:14px">Network</div>
+          <div style="font-size:12px;color:var(--text3)">Pan-African connections</div>
+        </div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;gap:14px">
+        <span style="font-size:22px">💼</span>
+        <div>
+          <div style="font-weight:500;font-size:14px">Career</div>
+          <div style="font-size:12px;color:var(--text3)">Referrals & job boards</div>
+        </div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px 24px;display:flex;align-items:center;gap:14px">
+        <span style="font-size:22px">⚡</span>
+        <div>
+          <div style="font-weight:500;font-size:14px">Impact</div>
+          <div style="font-size:12px;color:var(--text3)">Products that matter</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="what-we-do">
+  <div class="container">
+    <div class="wwd-header reveal">
+      <div class="section-tag section-tag-teal" style="margin:0 auto 24px;display:inline-flex">What We Offer</div>
+      <h2 class="heading-lg" style="margin-bottom:16px">Everything you need to <span class="gradient-text">level up</span></h2>
+      <p style="color:var(--text2);font-size:16px;font-weight:300">From your first meetup to your first CPO role — we've designed the community around what actually moves the needle.</p>
+    </div>
+    <div class="wwd-grid reveal" style="transition-delay:0.1s">
+      <div class="wwd-card">
+        <div class="wwd-icon-wrap" style="background:rgba(124,92,252,0.12)">📍</div>
+        <div class="wwd-card-title">Meetups</div>
+        <div class="wwd-card-text">Monthly physical meetups across Lagos and virtual sessions for remote members. Real conversations, real networking — no awkward speed networking.</div>
+      </div>
+      <div class="wwd-card">
+        <div class="wwd-icon-wrap" style="background:rgba(45,226,184,0.12)">🎓</div>
+        <div class="wwd-card-title">Workshops & Masterclasses</div>
+        <div class="wwd-card-text">Deep-dive sessions led by PMs at Flutterwave, Google, Interswitch, and more. Practical frameworks you can apply the next morning.</div>
+      </div>
+      <div class="wwd-card">
+        <div class="wwd-icon-wrap" style="background:rgba(255,107,157,0.12)">🤝</div>
+        <div class="wwd-card-title">Networking Sessions</div>
+        <div class="wwd-card-text">Structured networking that actually works. Hosted dinners, curated introductions, and Slack channels organized by industry and stage.</div>
+      </div>
+      <div class="wwd-card">
+        <div class="wwd-icon-wrap" style="background:rgba(255,181,71,0.12)">🧭</div>
+        <div class="wwd-card-title">Mentorship Programs</div>
+        <div class="wwd-card-text">Get matched with a senior PM mentor for a 3-month structured program. Bi-weekly 1:1s, portfolio review, and career coaching included.</div>
+      </div>
+      <div class="wwd-card">
+        <div class="wwd-icon-wrap" style="background:rgba(124,92,252,0.12)">📈</div>
+        <div class="wwd-card-title">Career Growth</div>
+        <div class="wwd-card-text">Exclusive job board, referral network, mock interview circles, and CV reviews. Our members move faster — because of who they know and how they're known.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="container">
+    <div class="events-header reveal">
+      <div>
+        <div class="section-tag section-tag-rose" style="display:inline-flex;margin-bottom:16px">Upcoming Events</div>
+        <h2 class="heading-lg">Don't miss what's <span class="gradient-text-rose">coming up</span></h2>
+      </div>
+      <div class="event-filters">
+        <button class="filter-btn active" onclick="filterEvents(this,'all')">All Events</button>
+        <button class="filter-btn" onclick="filterEvents(this,'free')">Free</button>
+        <button class="filter-btn" onclick="filterEvents(this,'paid')">Paid</button>
+        <button class="filter-btn" onclick="filterEvents(this,'virtual')">Virtual</button>
+        <button class="filter-btn" onclick="filterEvents(this,'physical')">Physical</button>
+      </div>
+    </div>
+    <div class="events-grid reveal" id="events-grid" style="transition-delay:0.1s">
+      <div class="event-card" data-type="physical free">
+        <div class="event-card-banner banner-purple"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Sat, 17 May 2025</span>
+            <span class="event-dot"></span>
+            <span>9:00 AM WAT</span>
+          </div>
+          <div class="event-title">PM Breakfast: The Art of Saying No</div>
+          <div class="event-desc">Join 40 PMs for a focused morning session on prioritization, stakeholder pushback, and the frameworks PMs use to say no without burning bridges.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-free" style="margin:0">Free Entry</span>
+            <span class="event-location">📍 Victoria Island, Lagos</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price free">Free</div>
+              <div style="font-size:11px;color:var(--text3)">38 / 50 spots left</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('PM Breakfast: The Art of Saying No', 'Free', 'Sat 17 May · Victoria Island')">Get Ticket</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-card" data-type="physical paid">
+        <div class="event-card-banner banner-teal"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Fri, 23 May 2025</span>
+            <span class="event-dot"></span>
+            <span>6:00 PM WAT</span>
+          </div>
+          <div class="event-title">Product Strategy Deep Dive Workshop</div>
+          <div class="event-desc">3-hour intensive on building roadmaps, writing compelling PRDs, and aligning stakeholders. Featuring a PM from a top Nigerian unicorn.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-paid" style="margin:0">Paid · Limited</span>
+            <span class="event-location">📍 Lekki Phase 1, Lagos</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price">₦5,000</div>
+              <div style="font-size:11px;color:var(--text3)">18 / 60 spots left</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('Product Strategy Deep Dive Workshop', '₦5,000', 'Fri 23 May · Lekki Phase 1')">Register</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-card" data-type="virtual free">
+        <div class="event-card-banner banner-rose"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Wed, 28 May 2025</span>
+            <span class="event-dot"></span>
+            <span>7:00 PM WAT</span>
+          </div>
+          <div class="event-title">Breaking Into Product: AMA with 3 PMs</div>
+          <div class="event-desc">Live Ask Me Anything with three PMs who recently made the transition — from engineering, design, and consulting. Submit your questions in advance.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-free" style="margin:0">Free · Virtual</span>
+            <span class="event-location">💻 Zoom · Link on registration</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price free">Free</div>
+              <div style="font-size:11px;color:var(--text3)">No cap · 112 registered</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('Breaking Into Product: AMA', 'Free', 'Wed 28 May · Zoom')">Register</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-card" data-type="physical paid">
+        <div class="event-card-banner banner-purple"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Sat, 7 Jun 2025</span>
+            <span class="event-dot"></span>
+            <span>10:00 AM WAT</span>
+          </div>
+          <div class="event-title">Annual PM Summit Lagos 2025</div>
+          <div class="event-desc">Full-day conference with 12 speakers, 4 workshops, and a PM job fair. The biggest product management event in West Africa this year.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-paid" style="margin:0">Early Bird Open</span>
+            <span class="event-location">📍 Eko Hotel, Lagos</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price">₦15,000</div>
+              <div style="font-size:11px;color:var(--text3)">Early bird · 142 registered</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('Annual PM Summit Lagos 2025', '₦15,000', 'Sat 7 Jun · Eko Hotel')">Get Ticket</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-card" data-type="virtual paid">
+        <div class="event-card-banner banner-teal"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Thu, 12 Jun 2025</span>
+            <span class="event-dot"></span>
+            <span>6:30 PM WAT</span>
+          </div>
+          <div class="event-title">Fintech PM Masterclass: Building for the Unbanked</div>
+          <div class="event-desc">A deep-dive into the unique challenges of building fintech products for underserved markets. Real case studies, real frameworks.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-paid" style="margin:0">Pro Members Free</span>
+            <span class="event-location">💻 Virtual · Recorded</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price">₦3,500</div>
+              <div style="font-size:11px;color:var(--text3)">Pro members: free access</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('Fintech PM Masterclass', '₦3,500', 'Thu 12 Jun · Virtual')">Register</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-card" data-type="physical free">
+        <div class="event-card-banner banner-rose"></div>
+        <div class="event-card-body">
+          <div class="event-date-badge">
+            <span>Sat, 21 Jun 2025</span>
+            <span class="event-dot"></span>
+            <span>3:00 PM WAT</span>
+          </div>
+          <div class="event-title">PM Speed Networking: Abuja Edition</div>
+          <div class="event-desc">The first PMConnect event in Abuja. Structured speed networking for PMs — meet 12 new people in 90 minutes. Light refreshments included.</div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px">
+            <span class="hcard-chip chip-free" style="margin:0">Free Entry</span>
+            <span class="event-location">📍 Abuja, FCT</span>
+          </div>
+          <div class="event-footer">
+            <div>
+              <div class="event-price free">Free</div>
+              <div style="font-size:11px;color:var(--text3)">22 / 40 spots left</div>
+            </div>
+            <button class="event-reg-btn" onclick="openModal('PM Speed Networking: Abuja', 'Free', 'Sat 21 Jun · Abuja')">Get Ticket</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <div class="section-tag" style="margin:0 auto 24px;display:inline-flex">Membership Plans</div>
+      <h2 class="heading-lg" style="margin-bottom:16px">Invest in your <span class="gradient-text">PM career</span></h2>
+      <p style="color:var(--text2);font-size:16px;font-weight:300">Flexible plans whether you want to dip your toes in or go all in on your product journey.</p>
+      <div class="pricing-toggle" id="toggle-wrap">
+        <span>Monthly</span>
+        <div class="toggle-track" id="billing-toggle" onclick="toggleBilling()">
+          <div class="toggle-thumb"></div>
+        </div>
+        <span>Annual</span>
+        <span class="save-badge">Save 30%</span>
+      </div>
+    </div>
+    <div class="pricing-grid reveal" style="transition-delay:0.15s">
+      <!-- Free -->
+      <div class="pricing-card">
+        <div class="plan-name">Community</div>
+        <div class="plan-price">Free</div>
+        <div class="plan-period">Forever free · No credit card</div>
+        <div class="plan-desc">Get your foot in the door. Access the community, attend free events, and start building your network.</div>
+        <ul class="plan-features">
+          <li><span class="check check-purple">✓</span> Access to Slack community</li>
+          <li><span class="check check-purple">✓</span> Free events & meetups</li>
+          <li><span class="check check-purple">✓</span> PMConnect newsletter</li>
+          <li><span class="check check-purple">✓</span> Community job board</li>
+          <li><span class="check check-purple" style="opacity:0.3">–</span> <span style="opacity:0.4">Workshop recordings</span></li>
+          <li><span class="check check-purple" style="opacity:0.3">–</span> <span style="opacity:0.4">Mentorship matching</span></li>
+          <li><span class="check check-purple" style="opacity:0.3">–</span> <span style="opacity:0.4">Priority event access</span></li>
+        </ul>
+        <button class="plan-btn plan-btn-ghost" onclick="openModal('Community Plan', 'Free', 'Membership')">Get Started Free</button>
+      </div>
+      <!-- Pro (featured) -->
+      <div class="pricing-card featured">
+        <div class="featured-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price" id="pro-price"><sup>₦</sup>5,000</div>
+        <div class="plan-period" id="pro-period">per month · billed monthly</div>
+        <div class="plan-desc">Everything a serious PM needs to grow — workshops, mentorship, and discounts on all paid events.</div>
+        <ul class="plan-features">
+          <li><span class="check check-teal">✓</span> Everything in Community</li>
+          <li><span class="check check-teal">✓</span> All workshop recordings</li>
+          <li><span class="check check-teal">✓</span> 50% off paid events</li>
+          <li><span class="check check-teal">✓</span> Mentorship program access</li>
+          <li><span class="check check-teal">✓</span> Monthly PM resource packs</li>
+          <li><span class="check check-teal">✓</span> Priority Slack channels</li>
+          <li><span class="check check-teal" style="opacity:0.35">–</span> <span style="opacity:0.4">VIP event access</span></li>
+        </ul>
+        <button class="plan-btn plan-btn-primary" onclick="openModal('Pro Membership', '₦5,000/mo', 'Membership')">Join Pro →</button>
+      </div>
+      <!-- VIP -->
+      <div class="pricing-card">
+        <div class="plan-name">VIP</div>
+        <div class="plan-price" id="vip-price"><sup>₦</sup>12,000</div>
+        <div class="plan-period" id="vip-period">per month · billed monthly</div>
+        <div class="plan-desc">For PMs who are serious about acceleration. Full access, exclusive networking, and a dedicated career concierge.</div>
+        <ul class="plan-features">
+          <li><span class="check check-amber">✓</span> Everything in Pro</li>
+          <li><span class="check check-amber">✓</span> All paid events included</li>
+          <li><span class="check check-amber">✓</span> Dedicated PM mentor</li>
+          <li><span class="check check-amber">✓</span> VIP networking dinners</li>
+          <li><span class="check check-amber">✓</span> Annual PM Summit ticket</li>
+          <li><span class="check check-amber">✓</span> Career concierge service</li>
+          <li><span class="check check-amber">✓</span> Early access to all events</li>
+        </ul>
+        <button class="plan-btn plan-btn-amber" onclick="openModal('VIP Membership', '₦12,000/mo', 'Membership')">Go VIP</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section id="proof">
+  <div class="container">
+    <div class="proof-header reveal">
+      <div class="section-tag" style="margin:0 auto 24px;display:inline-flex">Social Proof</div>
+      <h2 class="heading-lg" style="margin-bottom:16px">The numbers <span class="gradient-text">speak for us</span></h2>
+      <p style="color:var(--text2);font-size:16px;font-weight:300">Real impact from a real community.</p>
+    </div>
+    <div class="stats-strip reveal" style="transition-delay:0.05s">
+      <div class="stat-cell">
+        <div class="stat-num gradient-text">1,200+</div>
+        <div class="stat-lbl">Community Members</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" style="color:var(--teal)">48</div>
+        <div class="stat-lbl">Events Hosted</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" style="color:var(--rose)">6</div>
+        <div class="stat-lbl">Cities Reached</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-num" style="color:var(--amber)">320+</div>
+        <div class="stat-lbl">Career Transitions</div>
+      </div>
+    </div>
+    <div class="testimonials-grid reveal" style="transition-delay:0.15s">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">I went from zero product experience to landing a PM role at a Series A startup in 6 months. The mentorship program here is genuinely world-class.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--grad1)">KA</div>
+          <div>
+            <div class="testi-name">Kingsley Adewale</div>
+            <div class="testi-role">PM · Credpal Finance</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">The workshops here are better than most paid online courses I've taken. The speakers are practitioners, not theorists — they teach what actually works.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#2de2b8,#1a6aff)">ZO</div>
+          <div>
+            <div class="testi-name">Zainab Olatunji</div>
+            <div class="testi-role">Senior PM · Moniepoint</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">PMConnect gave me something no online resource could: actual relationships. I've gotten two job referrals and a co-founder through this community.</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:linear-gradient(135deg,#ff6b9d,#ff9d4d)">BO</div>
+          <div>
+            <div class="testi-name">Babatunde Omotosho</div>
+            <div class="testi-role">Product Lead · Early-stage startup</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="section-tag" style="margin:0 auto 24px;display:inline-flex">Ready to Join?</div>
+      <h2 class="cta-title">Join the Next Generation<br>of <span class="gradient-text">Product Leaders</span></h2>
+      <p class="cta-sub">Over 1,200 PMs have already found their community, their mentors, and their next role through PMConnect. Your seat is waiting.</p>
+      <div class="cta-actions">
+        <button class="btn btn-primary btn-lg" onclick="openModal('Community Membership', 'Free to start', 'Join Now')">
+          <span>Join Now — It's Free</span>
+          <span>→</span>
+        </button>
+        <a href="#pricing" class="btn btn-outline btn-lg">See Paid Plans</a>
+      </div>
+      <div style="margin-top:28px;font-size:13px;color:var(--text3)">No credit card required · Cancel anytime · Instant Slack access</div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section id="newsletter">
+  <div class="container">
+    <div class="newsletter-inner reveal">
+      <div class="section-tag section-tag-teal" style="margin:0 auto 24px;display:inline-flex">Stay in the Loop</div>
+      <h2 style="font-family:var(--font-display);font-size:32px;font-weight:700;margin-bottom:12px">Get event updates <span class="gradient-text">first</span></h2>
+      <p style="color:var(--text2);font-size:15px;font-weight:300">Early access to events, PM insights, and community updates. No spam — just things worth reading.</p>
+      <div class="newsletter-form">
+        <input class="newsletter-input" type="email" placeholder="your@email.com" id="newsletter-email">
+        <button class="btn btn-teal" onclick="subscribeNewsletter()">Subscribe →</button>
+      </div>
+      <div style="margin-top:14px;font-size:12px;color:var(--text3)" id="newsletter-msg"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">PMConnect</div>
+        <p class="footer-brand-text">Building Africa's strongest product management ecosystem — one meetup, one mentor, one breakthrough at a time.</p>
+        <div class="social-links">
+          <a class="social-btn" title="Twitter/X">𝕏</a>
+          <a class="social-btn" title="LinkedIn">in</a>
+          <a class="social-btn" title="Instagram">◉</a>
+          <a class="social-btn" title="Slack">◈</a>
+        </div>
+        <div style="margin-top:20px;font-size:13px;color:var(--text3)">
+          📍 Lagos, Nigeria<br>
+          ✉️ hello@pmconnect.africa<br>
+          📞 +234 800 PMCONNECT
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Community</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#vision">Vision & Mission</a></li>
+          <li><a href="#what-we-do">What We Do</a></li>
+          <li><a href="#proof">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Events</div>
+        <ul class="footer-links">
+          <li><a href="#events">Upcoming Events</a></li>
+          <li><a href="#">Past Recordings</a></li>
+          <li><a href="#">Submit a Talk</a></li>
+          <li><a href="#">Partner With Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Membership</div>
+        <ul class="footer-links">
+          <li><a href="#pricing">Pricing Plans</a></li>
+          <li><a href="#">Mentorship Program</a></li>
+          <li><a href="#">Job Board</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 PMConnect Africa. All rights reserved.</span>
+      <span style="display:flex;gap:20px">
+        <a href="#" style="color:var(--text3);text-decoration:none">Privacy Policy</a>
+        <a href="#" style="color:var(--text3);text-decoration:none">Terms of Use</a>
+        <a href="#" style="color:var(--text3);text-decoration:none">Cookie Policy</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- REGISTRATION MODAL -->
+<div class="modal-overlay" id="reg-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-title" id="modal-event-title">Register for Event</div>
+    <div class="modal-sub" id="modal-event-meta">Complete your registration below</div>
+    <div class="form-field">
+      <label class="form-label">Full Name</label>
+      <input class="form-input" type="text" placeholder="Umar Tajudeen">
+    </div>
+    <div class="form-field">
+      <label class="form-label">Email Address</label>
+      <input class="form-input" type="email" placeholder="umar@example.com">
+    </div>
+    <div class="form-field">
+      <label class="form-label">Phone Number</label>
+      <input class="form-input" type="tel" placeholder="+234 800 000 0000">
+    </div>
+    <div class="form-field">
+      <label class="form-label">Your PM Experience</label>
+      <select class="form-select">
+        <option>Aspiring PM (0–1 years)</option>
+        <option>Junior PM (1–3 years)</option>
+        <option>Mid-level PM (3–5 years)</option>
+        <option>Senior PM (5+ years)</option>
+        <option>Product Lead / CPO</option>
+      </select>
+    </div>
+    <div id="modal-price-row" style="margin:16px 0;padding:14px;background:var(--surface);border-radius:var(--radius);display:flex;align-items:center;justify-content:space-between">
+      <span style="font-size:14px;color:var(--text2)">Amount</span>
+      <span style="font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--teal)" id="modal-price">Free</span>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;padding:14px" onclick="submitRegistration()">
+      Complete Registration →
+    </button>
+    <div class="modal-footer" style="margin-top:14px">
+      🔒 Secure registration · Confirmation sent to your email
+    </div>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="success-modal">
+  <div class="modal" style="text-align:center;padding:48px 40px">
+    <div style="font-size:48px;margin-bottom:20px">🎉</div>
+    <h3 class="modal-title gradient-text" style="font-size:26px;margin-bottom:12px">You're In!</h3>
+    <p style="color:var(--text2);font-size:15px;margin-bottom:28px;font-weight:300">Check your email for your confirmation and event details. We can't wait to see you there!</p>
+    <button class="btn btn-primary btn-lg" style="margin:0 auto" onclick="closeModal()">Back to Events →</button>
+  </div>
+</div>
+
+<script>
+  // SCROLL REVEAL
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => observer.observe(el));
+
+  // EVENT FILTER
+  function filterEvents(btn, type) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.event-card').forEach(card => {
+      if (type === 'all' || card.dataset.type.includes(type)) {
+        card.style.display = '';
+        card.style.opacity = '1';
+      } else {
+        card.style.opacity = '0';
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // BILLING TOGGLE
+  let isAnnual = false;
+  function toggleBilling() {
+    isAnnual = !isAnnual;
+    const t = document.getElementById('billing-toggle');
+    t.classList.toggle('on', isAnnual);
+    const proPrice = document.getElementById('pro-price');
+    const vipPrice = document.getElementById('vip-price');
+    const proPeriod = document.getElementById('pro-period');
+    const vipPeriod = document.getElementById('vip-period');
+    if (isAnnual) {
+      proPrice.innerHTML = '<sup>₦</sup>42,000';
+      vipPrice.innerHTML = '<sup>₦</sup>100,800';
+      proPeriod.textContent = 'per year · save 30%';
+      vipPeriod.textContent = 'per year · save 30%';
+    } else {
+      proPrice.innerHTML = '<sup>₦</sup>5,000';
+      vipPrice.innerHTML = '<sup>₦</sup>12,000';
+      proPeriod.textContent = 'per month · billed monthly';
+      vipPeriod.textContent = 'per month · billed monthly';
+    }
+  }
+
+  // MODAL
+  function openModal(title, price, meta) {
+    document.getElementById('modal-event-title').textContent = title;
+    document.getElementById('modal-event-meta').textContent = meta;
+    document.getElementById('modal-price').textContent = price;
+    document.getElementById('reg-modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('reg-modal').classList.remove('open');
+    document.getElementById('success-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function submitRegistration() {
+    document.getElementById('reg-modal').classList.remove('open');
+    document.getElementById('success-modal').classList.add('open');
+  }
+
+  document.querySelectorAll('.modal-overlay').forEach(el => {
+    el.addEventListener('click', function(e) {
+      if (e.target === this) closeModal();
+    });
+  });
+
+  // NEWSLETTER
+  function subscribeNewsletter() {
+    const email = document.getElementById('newsletter-email').value;
+    const msg = document.getElementById('newsletter-msg');
+    if (!email || !email.includes('@')) {
+      msg.style.color = '#ff6b9d';
+      msg.textContent = 'Please enter a valid email address.';
+      return;
+    }
+    msg.style.color = '#2de2b8';
+    msg.textContent = '✓ You\'re subscribed! Welcome to the PMConnect community.';
+    document.getElementById('newsletter-email').value = '';
+  }
+
+  // ESCAPE KEY
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
